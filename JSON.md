@@ -29,9 +29,8 @@ _В качестве значений в JSON могут быть использ
 `"students":[`<br/>
     `{"firstName":"Igor", "lastName":"Khomyakov"}, `<br/>
     `{"firstName":"Aleksey", "lastName":"Plotnikov"},`<br/>
-    `{"firstName":"Kate", "lastName":"Tulyakova"}`<br/>
-`]`<br/>
-`}`<br/>
+    `{"firstName":"Kate", "lastName":"Tulyakova"}] `<br/>
+`}`
 
 <p id="demo"></p>
 
