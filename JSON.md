@@ -35,7 +35,7 @@ _В качестве значений в JSON могут быть использ
 
 <p id="demo"></p>
 
-## Example Parse
+## Output information to a page using JSON.parse();
 
 `<p id="demo"></p>`<br/>
 `<script>`<br/>
