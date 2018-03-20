@@ -26,10 +26,10 @@ _В качестве значений в JSON могут быть использ
 ## JSON Example
 
 `{`<br/>
-`"employees":[`<br/>
-    `{"firstName":"John", "lastName":"Doe"}, `<br/>
-    `{"firstName":"Anna", "lastName":"Smith"},`<br/>
-    `{"firstName":"Peter", "lastName":"Jones"}`<br/>
+`"students":[`<br/>
+    `{"firstName":"Igor", "lastName":"Khomyakov"}, `<br/>
+    `{"firstName":"Aleksey", "lastName":"Plotnikov"},`<br/>
+    `{"firstName":"Kate", "lastName":"Tulyakova"}`<br/>
 `]`<br/>
 `}`<br/>
 
