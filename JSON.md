@@ -33,5 +33,20 @@ _В качестве значений в JSON могут быть использ
 `]`<br/>
 `}`<br/>
 
-_In the example above, the object "employees" is an array. It contains three objects.<br/>_
-_Each object is a record of a person (with a first name and a last name)._
+<p id="demo"></p>
+
+## Example Parse
+
+`<p id="demo"></p>`<br/>
+`<script>`<br/>
+`var example = '{"students":[' +`<br/>
+`'{"firstName":"Igor","lastName":"Khomyakov" },' +`<br/>
+`'{"firstName":"Aleksey","lastName":"Plotnikov" },' +`<br/>
+`'{"firstName":"Kate","lastName":"Tulyakova" }]}';`<br/>
+`obj = JSON.parse(example);`<br/>
+`document.getElementById("demo").innerHTML =`<br/>
+`obj.students[0].firstName;`<br/>
+`</script>`<br/>
+
+## Result
+_**Igor**_
