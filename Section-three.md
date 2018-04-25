@@ -9,6 +9,8 @@
 
 _UML с описанием классов?_
 
+![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/3dcontext.png)
+![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/3dfactory.png)
 
 ## 3.1.1. Состав и назначение библиотеки
 Библиотека визуализации объектов построена по модульному принципу, позволяющему оперативно добавлять новые объекты без необходимости внесения изменений во всю кодовую базу. В состав библиотеки входит набор универсальных модулей:
