@@ -23,4 +23,7 @@ _UML с описанием классов?_
 
 _UML объектов испытания?_
 
+![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/3dfactory-test.png)
+![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/testing.png)
+
 ## 3.2.1. Средства разработки
