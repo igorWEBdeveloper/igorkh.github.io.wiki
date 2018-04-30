@@ -27,6 +27,7 @@ _3.1. UML-диаграмма классов "Модуль определения
 _3.2. UML-диаграмма классов "Модуль отображения модели геометрической фигуры"_
 
 <p>Данная диаграмма имеет имя "Context3D", атрибут "gl", методы:"constructor(canvas, opt_attribs, opt_onError), setColor(p), setBuffers(vertices,triangles), setShaders(vsrc,fsrc), drawScene(s)".</p>
+
 # 3.2. Исследовательские испытания модулей библиотеки
 
 _UML объектов испытания?_
