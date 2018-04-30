@@ -19,7 +19,7 @@ _UML с описанием классов?_
 ![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/3dcontext.png)
 ![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/3dfactory.png)
 
-# 3.2. Исследовательские испытания библиотеки
+# 3.2. Исследовательские испытания модулей библиотеки
 
 _UML объектов испытания?_
 
