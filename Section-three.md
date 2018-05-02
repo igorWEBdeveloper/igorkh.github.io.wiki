@@ -22,7 +22,7 @@
 _3.1. UML-диаграмма классов "Модуль определения структуры геометрической фигуры"_
 <p>В верхней части диаграммы указывается имя класса, в нашем случаи: "Factory3D". Далее идет поле с атрибутам: "object". Нижняя часть содержит методы класса, такие как: "constructor(), polyhedron (vertexes,edges), triangles (obj)".</p>
 
-![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/3dcontext.png)
+![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/context-uml-reload.png)
 
 _3.2. UML-диаграмма классов "Модуль отображения модели геометрической фигуры"_
 
@@ -49,7 +49,7 @@ _3.3. UML-диаграмма последовательности "Тест мо
 
 _3.4. UML-диаграмма последовательности "Тест модуля отображения геометрической фигуры"_
 
-![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/testing.png)
+![](https://github.com/igorWEBdeveloper/igorkh.github.io/blob/master/uml/3dtesting-reload.png)
 
 _3.5. UML-диаграмма последовательности "Интеграционный тест"_
 
